@@ -37,9 +37,16 @@ npm start
 
 ### Frontend
 
-1. Navigate to the `frontend` directory:
+1. Navigate to the `frontend` directory in another terminal:
 ```bash
 cd frontend
 ```
 
-2. Start the live server.
+2. Open up the directory in VSCode or use this command.
+```bash
+code .
+```
+
+3. Open up the `index.html` file.
+
+4. Click the "Go Live" button on the bottom right.
